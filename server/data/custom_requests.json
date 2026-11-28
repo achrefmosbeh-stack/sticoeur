@@ -1,0 +1,14 @@
+[
+  {
+    "id": "CUST-101",
+    "createdAt": "2026-11-27T10:00:00.000Z",
+    "name": "Club Robotique INSAT",
+    "phone": "21000111",
+    "email": "contact@robotique-insat.tn",
+    "quantity": 150,
+    "size": "7x7 cm",
+    "finish": "Holographique",
+    "details": "Stickers logo du hackathon annuel avec fond transparent et bord blanc die-cut.",
+    "status": "Devis envoyé"
+  }
+]

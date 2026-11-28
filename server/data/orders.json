@@ -1,0 +1,107 @@
+[
+  {
+    "id": "STIC-8921",
+    "createdAt": "2026-11-27T14:32:00.000Z",
+    "customer": {
+      "fullName": "Yassine Ben Amor",
+      "phone": "98123456",
+      "email": "yassine.ba@gmail.com",
+      "governorate": "Tunis",
+      "city": "El Menzah 6",
+      "address": "Résidence Les Jasmins, Appt B4",
+      "notes": "Sonner à l'interphone Ben Amor svp"
+    },
+    "items": [
+      {
+        "id": "stic-01",
+        "title": "Chbik Tchouf? (شبيه يشوف)",
+        "price": 3.5,
+        "quantity": 2,
+        "finish": "Holographique"
+      },
+      {
+        "id": "stic-06",
+        "title": "404 Brain Not Found",
+        "price": 3.5,
+        "quantity": 1,
+        "finish": "Holographique"
+      },
+      {
+        "id": "stic-14",
+        "title": "Pack 100% Tounsi (10 Stickers)",
+        "price": 25.0,
+        "quantity": 1,
+        "finish": "Mixte"
+      }
+    ],
+    "subtotal": 35.5,
+    "shipping": 7.0,
+    "total": 42.5,
+    "paymentMethod": "COD",
+    "status": "en_cours",
+    "statusLabel": "En préparation"
+  },
+  {
+    "id": "STIC-8920",
+    "createdAt": "2026-11-26T18:15:00.000Z",
+    "customer": {
+      "fullName": "Mariem Trabelsi",
+      "phone": "22456789",
+      "email": "mariem.tr@gmail.com",
+      "governorate": "Sousse",
+      "city": "Kantaoui",
+      "address": "Avenue de l'Environnement, Villa 12",
+      "notes": "Livraison après 16h"
+    },
+    "items": [
+      {
+        "id": "stic-10",
+        "title": "Luffy Gear 5 Sun God",
+        "price": 4.5,
+        "quantity": 2,
+        "finish": "Holographique"
+      },
+      {
+        "id": "stic-02",
+        "title": "Taxi Jaune 9attous",
+        "price": 4.0,
+        "quantity": 1,
+        "finish": "Brillant"
+      }
+    ],
+    "subtotal": 13.0,
+    "shipping": 7.0,
+    "total": 20.0,
+    "paymentMethod": "COD",
+    "status": "expedie",
+    "statusLabel": "Expédiée (Aramex / Yalidine)"
+  },
+  {
+    "id": "STIC-8919",
+    "createdAt": "2026-11-25T11:40:00.000Z",
+    "customer": {
+      "fullName": "Ahmed Gharbi",
+      "phone": "55789123",
+      "email": "ahmed.gh@outlook.com",
+      "governorate": "Sfax",
+      "city": "Route Teniour Km 3",
+      "address": "Immeuble Palmarium",
+      "notes": ""
+    },
+    "items": [
+      {
+        "id": "stic-15",
+        "title": "Pack Developer Pro (12 Stickers)",
+        "price": 28.0,
+        "quantity": 2,
+        "finish": "Mixte"
+      }
+    ],
+    "subtotal": 56.0,
+    "shipping": 0.0,
+    "total": 56.0,
+    "paymentMethod": "COD",
+    "status": "livre",
+    "statusLabel": "Livrée & Payée"
+  }
+]
