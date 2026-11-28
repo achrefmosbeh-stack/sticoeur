@@ -10,7 +10,7 @@ import CheckoutModal from './components/CheckoutModal';
 import AdminDashboard from './components/AdminDashboard';
 
 // Fallback initial products if server is starting
-import initialProductsData from '../../server/data/products.json';
+import initialProductsData from './data/products.json';
 
 export default function App() {
   const [products, setProducts] = useState(initialProductsData || []);
